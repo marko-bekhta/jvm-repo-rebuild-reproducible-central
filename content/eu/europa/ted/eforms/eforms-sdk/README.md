@@ -13,6 +13,7 @@ rebuilding **36 releases** of eu.europa.ted.eforms:eforms-sdk:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [2.0.0-alpha.6](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.6/pom) | | | |
 | [2.0.0-alpha.5](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.5/pom) | | | |
 | [2.0.0-alpha.4](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.4/pom) | | | |
 | [2.0.0-alpha.3](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.3/pom) | | | |

@@ -13,6 +13,7 @@ rebuilding **9 releases** of eu.europa.ted.eforms:eforms-core-java:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [2.0.0-alpha.1](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/2.0.0-alpha.1/pom) | | | |
 | [1.10.0](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/1.10.0/pom) | | | |
 | [1.9.1](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/1.9.1/pom) | | | |
 | [1.9.0](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/1.9.0/pom) | | | |
