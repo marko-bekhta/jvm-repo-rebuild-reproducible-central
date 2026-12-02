@@ -21,6 +21,8 @@ rebuilding **14 releases** of io.telicent.smart-caches.graph:scg-base:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [1.2.9](https://central.sonatype.com/artifact/io.telicent.smart-caches.graph/scg-base/1.2.9/pom) | | | |
+| [1.2.8](https://central.sonatype.com/artifact/io.telicent.smart-caches.graph/scg-base/1.2.8/pom) | | | |
 | [1.2.7](https://central.sonatype.com/artifact/io.telicent.smart-caches.graph/scg-base/1.2.7/pom) | | | |
 | [1.2.6](https://central.sonatype.com/artifact/io.telicent.smart-caches.graph/scg-base/1.2.6/pom) | | | |
 | [1.2.5](https://central.sonatype.com/artifact/io.telicent.smart-caches.graph/scg-base/1.2.5/pom) | | | |
