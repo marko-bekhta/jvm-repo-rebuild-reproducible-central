@@ -13,6 +13,7 @@ rebuilding **2 releases** of org.codehaus.mojo:tidy-maven-plugin:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [1.5.1](https://central.sonatype.com/artifact/org.codehaus.mojo/tidy-maven-plugin/1.5.1/pom) | | | |
 | [1.5.0](https://central.sonatype.com/artifact/org.codehaus.mojo/tidy-maven-plugin/1.5.0/pom) | | | |
 | [1.4.1](https://central.sonatype.com/artifact/org.codehaus.mojo/tidy-maven-plugin/1.4.1/pom) | | | |
 | [1.4.0](https://central.sonatype.com/artifact/org.codehaus.mojo/tidy-maven-plugin/1.4.0/pom) | | | |

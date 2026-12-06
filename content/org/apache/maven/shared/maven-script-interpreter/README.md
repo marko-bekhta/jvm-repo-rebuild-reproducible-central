@@ -13,6 +13,7 @@ rebuilding **4 releases** of org.apache.maven.shared:maven-script-interpreter:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [1.10](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-script-interpreter/1.10/pom) | | | |
 | [1.9](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-script-interpreter/1.9/pom) | | | |
 | [1.8](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-script-interpreter/1.8/pom) | | | |
 | [1.7](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-script-interpreter/1.7/pom) | | | |

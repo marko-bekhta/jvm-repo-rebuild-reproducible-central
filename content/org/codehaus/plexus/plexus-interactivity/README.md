@@ -20,6 +20,7 @@ rebuilding **3 releases** of org.codehaus.plexus:plexus-interactivity:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [1.6.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interactivity/1.6.1/pom) | | | |
 | [1.6.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interactivity/1.6.0/pom) | | | |
 | [1.5.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interactivity/1.5.1/pom) | | | |
 | [1.4](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interactivity/1.4/pom) | | | |

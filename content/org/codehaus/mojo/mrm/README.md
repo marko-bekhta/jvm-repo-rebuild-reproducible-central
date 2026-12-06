@@ -22,6 +22,7 @@ rebuilding **4 releases** of org.codehaus.mojo:mrm:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [2.1.1](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/2.1.1/pom) | | | |
 | [2.1.0](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/2.1.0/pom) | | | |
 | [2.0.0](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/2.0.0/pom) | | | |
 | [1.8.0](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/1.8.0/pom) | | | |
