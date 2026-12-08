@@ -23,6 +23,7 @@ rebuilding **18 releases** of com.flowlogix:flowlogix:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [11.9](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.9/pom) | | | |
 | [11.8](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.8/pom) | | | |
 | [11.7.7](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.7.7/pom) | | | |
 | [11.7.6](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.7.6/pom) | | | |

@@ -15,6 +15,7 @@ rebuilding **3 releases** of org.apache.sling:org.apache.sling.i18n:
 | -- | --------- | ------ | -- |
 | [3.0.4](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.i18n/3.0.4/pom) | | | |
 | [3.0.0](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.i18n/3.0.0/pom) | | | |
+| [2.6.8](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.i18n/2.6.8/pom) | | | |
 | [2.6.6](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.i18n/2.6.6/pom) | | | |
 | [2.6.4](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.i18n/2.6.4/pom) | [mvn jdk11](org.apache.sling.i18n-2.6.4.buildspec) | [result](org.apache.sling.i18n-2.6.4.buildinfo): [3 :white_check_mark:  1 :warning:](org.apache.sling.i18n-2.6.4.buildcompare) [:mag:](org.apache.sling.i18n-2.6.4.diffoscope) [:memo:](https://github.com/apache/sling-org-apache-sling-i18n/pull/16) | 257K |
 | [2.6.2](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.i18n/2.6.2/pom) | [mvn jdk11](org.apache.sling.i18n-2.6.2.buildspec) | [result](org.apache.sling.i18n-2.6.2.buildinfo): [3 :white_check_mark:  1 :warning:](org.apache.sling.i18n-2.6.2.buildcompare) [:mag:](org.apache.sling.i18n-2.6.2.diffoscope) [:memo:](https://github.com/apache/sling-org-apache-sling-i18n/pull/10) | 256K |

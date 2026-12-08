@@ -55,6 +55,7 @@ rebuilding **3 releases** of org.apache.wayang:wayang:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [1.2.0](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.2.0/pom) | | | |
 | [1.1.1](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.1.1/pom) | | | |
 | [1.1.0](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.1.0/pom) | | | |
 | [1.0.0](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.0.0/pom) | | | |

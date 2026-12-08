@@ -1,7 +1,7 @@
 content/biz/aQute/bnd/plugins/bnd-plugins-7.0.0.buildspec:7.5.0
 content/ch/qos/logback/logback-1.5.8.buildspec:1.6.8
 content/ch/vorburger/mariaDB4j/mariaDB4j-pom-3.1.0.buildspec:3.3.1
-content/com/flowlogix/flowlogix-9.0.5.buildspec:11.8
+content/com/flowlogix/flowlogix-9.0.5.buildspec:11.9
 content/com/cognite/units/units-catalog/units-catalog-0.1.14.buildspec:0.2.0
 content/com/fasterxml/oss-parent/oss-parent-61.buildspec:81
 content/com/fasterxml/woodstox/woodstox-core-7.0.0.buildspec:7.3.0
@@ -157,7 +157,7 @@ content/org/apache/ratis/ratis-3.1.1.buildspec:3.3.1
 content/org/apache/shiro/shiro-2.0.1.buildspec:3.0.2
 content/org/apache/struts/struts2-6.6.0.buildspec:7.5.1
 content/org/apache/syncope/syncope-3.0.8.buildspec:4.1.4
-content/org/apache/wayang/wayang-0.7.1.buildspec:1.1.1
+content/org/apache/wayang/wayang-0.7.1.buildspec:1.2.0
 content/org/apache/wicket/wicket-parent-10.2.0.buildspec:11.0.0
 content/org/apache/wss4j/wss4j-3.0.3.buildspec:4.0.3
 content/org/apache/activemq/artemis/artemis-2.37.0.buildspec:2.57.0
