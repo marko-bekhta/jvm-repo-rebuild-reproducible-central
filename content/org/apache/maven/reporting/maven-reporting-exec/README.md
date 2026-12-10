@@ -13,6 +13,7 @@ rebuilding **16 releases** of org.apache.maven.reporting:maven-reporting-exec:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [2.1.0](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-exec/2.1.0/pom) | | | |
 | [2.0.1](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-exec/2.0.1/pom) | | | |
 | [2.0.0](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-exec/2.0.0/pom) | | | |
 | [2.0.0-M14](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-exec/2.0.0-M14/pom) | [mvn jdk8 w](maven-reporting-exec-2.0.0-M14.buildspec) | [result](maven-reporting-exec-2.0.0-M14.buildinfo): [6 :white_check_mark: ](maven-reporting-exec-2.0.0-M14.buildcompare) | 302K |
