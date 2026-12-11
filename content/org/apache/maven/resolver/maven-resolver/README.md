@@ -47,6 +47,7 @@ rebuilding **43 releases** of org.apache.maven.resolver:maven-resolver:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [2.0.27](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.27/pom) | | | |
 | [2.0.26](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.26/pom) | | | |
 | [2.0.25](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.25/pom) | | | |
 | [2.0.24](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.24/pom) | | | |

@@ -36,6 +36,7 @@ rebuilding **5 releases** of org.hibernate.search:hibernate-search-bom:
 | -- | --------- | ------ | -- |
 | [9.0.0.CR1](https://central.sonatype.com/artifact/org.hibernate.search/hibernate-search-bom/9.0.0.CR1/pom) | | | |
 | [9.0.0.Beta1](https://central.sonatype.com/artifact/org.hibernate.search/hibernate-search-bom/9.0.0.Beta1/pom) | | | |
+| [8.4.2.Final](https://central.sonatype.com/artifact/org.hibernate.search/hibernate-search-bom/8.4.2.Final/pom) | | | |
 | [8.4.1.Final](https://central.sonatype.com/artifact/org.hibernate.search/hibernate-search-bom/8.4.1.Final/pom) | | | |
 | [8.4.0.Final](https://central.sonatype.com/artifact/org.hibernate.search/hibernate-search-bom/8.4.0.Final/pom) | | | |
 | [8.4.0.CR1](https://central.sonatype.com/artifact/org.hibernate.search/hibernate-search-bom/8.4.0.CR1/pom) | | | |
