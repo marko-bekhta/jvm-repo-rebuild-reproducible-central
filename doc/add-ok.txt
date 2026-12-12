@@ -83,7 +83,7 @@ content/com/spotify/github-client/github-client-0.3.2.buildspec:0.5.8
 content/de/gematik/pki/gemLibPki/gemLibPki-2.1.8.buildspec:6.1.0
 content/de/unentscheidbar/migratedb/migratedb-1.2.0.buildspec:1.6.0
 content/dev/langchain4j/langchain4j-0.35.0.buildspec:1.25.0
-content/dk/mada/jaxrs/openapi-jaxrs-client/openapi-jaxrs-client-0.11.6.buildspec:0.13.3
+content/dk/mada/jaxrs/openapi-jaxrs-client/openapi-jaxrs-client-0.11.6.buildspec:0.13.4
 content/dk/mada/style/mada-style-gradle/mada-style-gradle-1.0.1.buildspec:1.20
 content/eu/europa/ted/eforms/eforms-core-java/eforms-core-java-1.4.0.buildspec:2.0.0-alpha.2
 content/eu/europa/ted/eforms/eforms-sdk/eforms-sdk-2.0.0-alpha.1.buildspec:2.0.0-alpha.7
@@ -95,7 +95,7 @@ content/fr/inria/gforge/spoon/spoon-core/spoon-core-11.1.1-beta-7.buildspec:11.5
 content/fr/marcwrobel/jbanking/jbanking-4.2.0.buildspec:4.3.0
 content/io/liftwizard/liftwizard-2.1.20.buildspec:2.1.54
 content/io/trino/trino-459.buildspec:484
-content/io/airlift/airbase/airbase-184.buildspec:430
+content/io/airlift/airbase/airbase-184.buildspec:431
 content/io/cucumber/ci-environment/ci-environment-10.0.1.buildspec:15.1.0
 content/io/cucumber/cucumber-expressions/cucumber-expressions-17.1.0.buildspec:20.2.0
 content/io/cucumber/cucumber-jvm/cucumber-jvm-7.19.0.buildspec:8.1.0
@@ -177,7 +177,7 @@ content/org/apache/directory/api/api-2.1.7.buildspec:2.1.9
 content/org/apache/directory/project/project-49.buildspec:52
 content/org/apache/felix/maven-bundle-plugin/maven-bundle-plugin-5.1.9.buildspec:6.2.0
 content/org/apache/httpcomponents/parent/httpcomponents-parent-13.buildspec:15
-content/org/apache/jackrabbit/filevault/jackrabbit-filevault-3.8.2.buildspec:4.3.0
+content/org/apache/jackrabbit/filevault/jackrabbit-filevault-3.8.2.buildspec:4.3.1
 content/org/apache/jackrabbit/jackrabbit/jackrabbit-2.23.0-beta.buildspec:2.23.6-beta
 content/org/apache/logging/parent/logging-parent-11.3.0.buildspec:12.1.1
 content/org/apache/logging/log4j/log4j/log4j-3.0.0-beta2.buildspec:3.0.0-beta3

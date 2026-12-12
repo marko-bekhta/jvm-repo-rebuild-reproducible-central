@@ -13,6 +13,7 @@ rebuilding **4 releases** of eu.europa.ted.eforms:efx-toolkit-java:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [2.0.0-alpha.12](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.12/pom) | | | |
 | [2.0.0-alpha.11](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.11/pom) | | | |
 | [2.0.0-alpha.10](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.10/pom) | | | |
 | [2.0.0-alpha.9](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.9/pom) | | | |
