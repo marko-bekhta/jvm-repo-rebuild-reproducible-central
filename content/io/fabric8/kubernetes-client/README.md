@@ -185,6 +185,7 @@ rebuilding **12 releases** of io.fabric8:kubernetes-client-project:
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
 | [8.0.0](https://central.sonatype.com/artifact/io.fabric8/kubernetes-client-project/8.0.0/pom) | | | |
+| [7.9.1](https://central.sonatype.com/artifact/io.fabric8/kubernetes-client-project/7.9.1/pom) | | | |
 | [7.9.0](https://central.sonatype.com/artifact/io.fabric8/kubernetes-client-project/7.9.0/pom) | | | |
 | [7.8.0](https://central.sonatype.com/artifact/io.fabric8/kubernetes-client-project/7.8.0/pom) | | | |
 | [7.7.0](https://central.sonatype.com/artifact/io.fabric8/kubernetes-client-project/7.7.0/pom) | | | |
