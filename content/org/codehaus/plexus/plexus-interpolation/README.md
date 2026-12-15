@@ -13,6 +13,7 @@ rebuilding **1 releases** of org.codehaus.plexus:plexus-interpolation:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [1.30.2](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interpolation/1.30.2/pom) | | | |
 | [1.30.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interpolation/1.30.1/pom) | | | |
 | [1.30.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interpolation/1.30.0/pom) | | | |
 | [1.29](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-interpolation/1.29/pom) | | | |
