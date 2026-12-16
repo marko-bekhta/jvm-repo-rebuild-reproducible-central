@@ -233,6 +233,7 @@ content/org/apache/maven/shared/maven-dependency-analyzer/maven-dependency-analy
 content/org/apache/maven/shared/maven-filtering/maven-filtering-4.0.0-beta-1.buildspec:4.0.0-beta-2
 content/org/apache/maven/shared/maven-script-interpreter/maven-script-interpreter-1.6.buildspec:1.10
 content/org/apache/maven/shared/maven-shared-jar/maven-shared-jar-3.1.1.buildspec:3.2.1
+content/org/apache/maven/shared/maven-shared-resources/maven-shared-resources-6.buildspec:7
 content/org/apache/maven/shared/maven-shared-utils/maven-shared-utils-3.4.2.buildspec:3.5.0
 content/org/apache/maven/shared/maven-verifier/maven-verifier-2.0.0-M1.buildspec:2.0.0
 content/org/apache/maven/skins/fluido/maven-fluido-skin-2.0.0-M11.buildspec:2.1.0
