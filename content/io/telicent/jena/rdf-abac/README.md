@@ -22,6 +22,7 @@ rebuilding **7 releases** of io.telicent.jena:rdf-abac:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [4.2.7](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.7/pom) | | | |
 | [4.2.6](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.6/pom) | | | |
 | [4.2.5](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.5/pom) | | | |
 | [4.2.4](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.4/pom) | | | |
