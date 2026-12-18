@@ -13,6 +13,7 @@ rebuilding **12 releases** of org.mybatis:mybatis-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [54](https://central.sonatype.com/artifact/org.mybatis/mybatis-parent/54/pom) | | | |
 | [53](https://central.sonatype.com/artifact/org.mybatis/mybatis-parent/53/pom) | | | |
 | [52](https://central.sonatype.com/artifact/org.mybatis/mybatis-parent/52/pom) | | | |
 | [51](https://central.sonatype.com/artifact/org.mybatis/mybatis-parent/51/pom) | | | |

@@ -27,6 +27,7 @@ rebuilding **17 releases** of tech.picnic.error-prone-support:error-prone-suppor
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [0.32.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.32.0/pom) | | | |
 | [0.31.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.31.0/pom) | | | |
 | [0.30.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.30.0/pom) | | | |
 | [0.29.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.29.0/pom) | | | |
