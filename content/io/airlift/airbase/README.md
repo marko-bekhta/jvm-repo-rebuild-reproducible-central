@@ -20,6 +20,8 @@ rebuilding **28 releases** of io.airlift:airbase:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [435](https://central.sonatype.com/artifact/io.airlift/airbase/435/pom) | | | |
+| [434](https://central.sonatype.com/artifact/io.airlift/airbase/434/pom) | | | |
 | [433](https://central.sonatype.com/artifact/io.airlift/airbase/433/pom) | | | |
 | [432](https://central.sonatype.com/artifact/io.airlift/airbase/432/pom) | | | |
 | [431](https://central.sonatype.com/artifact/io.airlift/airbase/431/pom) | | | |

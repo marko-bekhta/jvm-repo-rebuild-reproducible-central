@@ -13,6 +13,7 @@ rebuilding **9 releases** of io.cucumber:gherkin:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [43.1.2](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.2/pom) | | | |
 | [43.1.1](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.1/pom) | | | |
 | [43.1.0](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.0/pom) | | | |
 | [43.0.0](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.0.0/pom) | | | |
