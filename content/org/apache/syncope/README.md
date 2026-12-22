@@ -167,6 +167,8 @@ rebuilding **12 releases** of org.apache.syncope:syncope:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [4.2.0](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.2.0/pom) | | | |
+| [4.1.5](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.5/pom) | | | |
 | [4.1.4](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.4/pom) | | | |
 | [4.1.3](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.3/pom) | | | |
 | [4.1.2](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.2/pom) | | | |
