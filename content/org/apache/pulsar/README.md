@@ -140,10 +140,12 @@ rebuilding **3 releases** of org.apache.pulsar:pulsar:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [5.0.2](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/5.0.2/pom) | | | |
 | [5.0.1](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/5.0.1/pom) | | | |
 | [5.0.0](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/5.0.0/pom) | | | |
 | [5.0.0-M2](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/5.0.0-M2/pom) | | | |
 | [5.0.0-M1](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/5.0.0-M1/pom) | | | |
+| [4.2.6](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.2.6/pom) | | | |
 | [4.2.5](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.2.5/pom) | | | |
 | [4.2.4](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.2.4/pom) | | | |
 | [4.2.3](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.2.3/pom) | | | |
@@ -154,6 +156,7 @@ rebuilding **3 releases** of org.apache.pulsar:pulsar:
 | [4.1.2](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.1.2/pom) | | | |
 | [4.1.1](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.1.1/pom) | | | |
 | [4.1.0](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.1.0/pom) | | | |
+| [4.0.15](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.0.15/pom) | | | |
 | [4.0.14](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.0.14/pom) | | | |
 | [4.0.13](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.0.13/pom) | | | |
 | [4.0.12](https://central.sonatype.com/artifact/org.apache.pulsar/pulsar/4.0.12/pom) | | | |
