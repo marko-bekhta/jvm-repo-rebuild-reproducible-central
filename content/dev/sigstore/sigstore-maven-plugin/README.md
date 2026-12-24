@@ -19,6 +19,7 @@ rebuilding **4 releases** of dev.sigstore:sigstore-maven-plugin:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [3.0.0-rc1](https://central.sonatype.com/artifact/dev.sigstore/sigstore-maven-plugin/3.0.0-rc1/pom) | | | |
 | [2.4.0](https://central.sonatype.com/artifact/dev.sigstore/sigstore-maven-plugin/2.4.0/pom) | | | |
 | [2.3.0](https://central.sonatype.com/artifact/dev.sigstore/sigstore-maven-plugin/2.3.0/pom) | | | |
 | [2.2.0](https://central.sonatype.com/artifact/dev.sigstore/sigstore-maven-plugin/2.2.0/pom) | | | |
