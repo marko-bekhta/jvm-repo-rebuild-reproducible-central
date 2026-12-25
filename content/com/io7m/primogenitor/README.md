@@ -22,6 +22,7 @@ rebuilding **34 releases** of com.io7m.primogenitor:com.io7m.primogenitor:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [10.6.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.6.0/pom) | | | |
 | [10.5.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.5.0/pom) | | | |
 | [10.4.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.4.0/pom) | | | |
 | [10.3.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.3.0/pom) | | | |
