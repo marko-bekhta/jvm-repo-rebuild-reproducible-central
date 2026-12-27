@@ -13,6 +13,7 @@ rebuilding **3 releases** of com.intellectualsites.fastasyncvoxelsniper:fastasyn
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [3.3.0](https://central.sonatype.com/artifact/com.intellectualsites.fastasyncvoxelsniper/fastasyncvoxelsniper/3.3.0/pom) | | | |
 | [3.2.5](https://central.sonatype.com/artifact/com.intellectualsites.fastasyncvoxelsniper/fastasyncvoxelsniper/3.2.5/pom) | | | |
 | [3.2.3](https://central.sonatype.com/artifact/com.intellectualsites.fastasyncvoxelsniper/fastasyncvoxelsniper/3.2.3/pom) | | | |
 | [3.2.2](https://central.sonatype.com/artifact/com.intellectualsites.fastasyncvoxelsniper/fastasyncvoxelsniper/3.2.2/pom) | | | |

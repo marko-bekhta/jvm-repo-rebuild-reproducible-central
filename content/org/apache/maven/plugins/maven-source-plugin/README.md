@@ -13,6 +13,7 @@ rebuilding **4 releases** of org.apache.maven.plugins:maven-source-plugin:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [4.0.0-beta-2](https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-source-plugin/4.0.0-beta-2/pom) | | | |
 | [4.0.0-beta-1](https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-source-plugin/4.0.0-beta-1/pom) | [mvn jdk21](maven-source-plugin-4.0.0-beta-1.buildspec) | [result](maven-source-plugin-4.0.0-beta-1.buildinfo): [6 :white_check_mark: ](maven-source-plugin-4.0.0-beta-1.buildcompare) | 435K |
 | [3.5.0](https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-source-plugin/3.5.0/pom) | | | |
 | [3.4.0](https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-source-plugin/3.4.0/pom) | | | |
