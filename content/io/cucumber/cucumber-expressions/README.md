@@ -13,6 +13,7 @@ rebuilding **7 releases** of io.cucumber:cucumber-expressions:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [20.3.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.3.0/pom) | | | |
 | [20.2.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.2.0/pom) | | | |
 | [20.1.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.1.0/pom) | | | |
 | [20.0.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.0.0/pom) | | | |

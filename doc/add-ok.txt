@@ -83,7 +83,7 @@ content/com/spotify/fmt-maven-plugin/fmt-maven-plugin-2.24.buildspec:2.29
 content/com/spotify/github-client/github-client-0.3.2.buildspec:0.5.8
 content/de/gematik/pki/gemLibPki/gemLibPki-2.1.8.buildspec:6.1.0
 content/de/unentscheidbar/migratedb/migratedb-1.2.0.buildspec:1.6.0
-content/dev/langchain4j/langchain4j-0.35.0.buildspec:1.25.0
+content/dev/langchain4j/langchain4j-0.35.0.buildspec:1.25.1
 content/dk/mada/jaxrs/openapi-jaxrs-client/openapi-jaxrs-client-0.11.6.buildspec:0.13.4
 content/dk/mada/style/mada-style-gradle/mada-style-gradle-1.0.1.buildspec:1.20
 content/eu/europa/ted/eforms/eforms-core-java/eforms-core-java-1.4.0.buildspec:2.0.0-alpha.2
@@ -98,7 +98,7 @@ content/io/liftwizard/liftwizard-2.1.20.buildspec:2.1.54
 content/io/trino/trino-459.buildspec:484
 content/io/airlift/airbase/airbase-184.buildspec:436
 content/io/cucumber/ci-environment/ci-environment-10.0.1.buildspec:15.1.0
-content/io/cucumber/cucumber-expressions/cucumber-expressions-17.1.0.buildspec:20.2.0
+content/io/cucumber/cucumber-expressions/cucumber-expressions-17.1.0.buildspec:20.3.0
 content/io/cucumber/cucumber-jvm/cucumber-jvm-7.19.0.buildspec:8.1.0
 content/io/cucumber/gherkin/gherkin-29.0.0.buildspec:43.1.2
 content/io/cucumber/gherkin-utils/gherkin-utils-9.0.0.buildspec:13.0.0
@@ -135,7 +135,7 @@ content/net/bytebuddy/byte-buddy-1.15.3.buildspec:1.18.17-jdk5
 content/net/revelc/code/impsort-maven-plugin/impsort-maven-plugin-1.12.0.buildspec:1.13.0
 content/net/sf/michael-o/michael-o-parent/michael-o-parent-17.buildspec:21
 content/net/sf/michael-o/tomcat/tomcat-authnz-spnego-ad/tomcat-authnz-spnego-ad-4.2.1.buildspec:4.3.0
-content/net/sourceforge/pmd/pmd-7.6.0.buildspec:7.30.0
+content/net/sourceforge/pmd/pmd-7.6.0.buildspec:7.31.0
 content/net/sourceforge/pmd/pmd-build-tools-config/pmd-build-tools-config-27.buildspec:40
 content/nl/basjes/codeowners/codeowners-parent/codeowners-parent-1.8.0.buildspec:2.0.0
 content/nl/basjes/maven/release/conventional-commits-version-policy/conventional-commits-version-policy-1.0.7.buildspec:2.0.0
@@ -392,4 +392,4 @@ content/org/webjars/webjars-locator-lite/webjars-locator-lite-1.0.0.buildspec:1.
 content/tech/picnic/error-prone-support/error-prone-support/error-prone-support-0.18.0.buildspec:0.32.0
 content/uk/org/okapibarcode/okapibarcode/okapibarcode-0.4.7.buildspec:0.6.0
 content/us/abstracta/jmeter/jmeter-java-dsl/jmeter-java-dsl-1.29.buildspec:2.3
-content/world/convex/convex-0.7.15.buildspec:0.8.20
+content/world/convex/convex-0.7.15.buildspec:0.8.21
