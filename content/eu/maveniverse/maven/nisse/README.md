@@ -28,6 +28,8 @@ rebuilding **4 releases** of eu.maveniverse.maven.nisse:nisse:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [0.10.2](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.10.2/pom) | | | |
+| [0.10.1](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.10.1/pom) | | | |
 | [0.10.0](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.10.0/pom) | | | |
 | [0.9.12](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.9.12/pom) | | | |
 | [0.9.11](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.9.11/pom) | | | |
