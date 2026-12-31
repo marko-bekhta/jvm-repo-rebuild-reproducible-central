@@ -13,6 +13,7 @@ rebuilding **4 releases** of com.fasterxml.uuid:java-uuid-generator:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | size |
 | -- | --------- | ------ | -- |
+| [5.3.0](https://central.sonatype.com/artifact/com.fasterxml.uuid/java-uuid-generator/5.3.0/pom) | | | |
 | [5.2.1](https://central.sonatype.com/artifact/com.fasterxml.uuid/java-uuid-generator/5.2.1/pom) | | | |
 | [5.2.0](https://central.sonatype.com/artifact/com.fasterxml.uuid/java-uuid-generator/5.2.0/pom) | | | |
 | [5.1.1](https://central.sonatype.com/artifact/com.fasterxml.uuid/java-uuid-generator/5.1.1/pom) | | | |
